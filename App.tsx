@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { SiteHeader } from './components/SiteHeader';
-import { HomeHero } from './components/HomeHero';
+import { LayoutHeader } from './components/LayoutHeader';
+import { LandingHero } from './components/LandingHero';
 import { About } from './components/About';
 import { Leadership } from './components/Leadership';
 import { Contact } from './components/Contact';
@@ -17,7 +17,7 @@ function App() {
       case ViewState.HOME:
         return (
           <>
-            <HomeHero onNavigate={setCurrentView} />
+            <LandingHero onNavigate={setCurrentView} />
             <About />
             <Leadership />
             <Contact />
@@ -32,13 +32,13 @@ function App() {
       case ViewState.MEMBERSHIP:
         return <MembershipForm />;
       default:
-        return <HomeHero onNavigate={setCurrentView} />;
+        return <LandingHero onNavigate={setCurrentView} />;
     }
   };
 
   return (
     <div className="min-h-screen flex flex-col font-sans text-gray-900 bg-gray-50">
-      <SiteHeader currentView={currentView} onNavigate={setCurrentView} />
+      <LayoutHeader currentView={currentView} onNavigate={setCurrentView} />
       
       <main className="flex-grow">
         {renderView()}
