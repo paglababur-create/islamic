@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Header } from './components/Header';
+import { SiteHeader } from './components/SiteHeader';
 import { HomeHero } from './components/HomeHero';
 import { About } from './components/About';
 import { Leadership } from './components/Leadership';
@@ -38,7 +38,7 @@ function App() {
 
   return (
     <div className="min-h-screen flex flex-col font-sans text-gray-900 bg-gray-50">
-      <Header currentView={currentView} onNavigate={setCurrentView} />
+      <SiteHeader currentView={currentView} onNavigate={setCurrentView} />
       
       <main className="flex-grow">
         {renderView()}
