@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Header } from './components/Header';
-import { Hero } from './components/Hero';
+import { HomeHero } from './components/HomeHero';
 import { About } from './components/About';
 import { Leadership } from './components/Leadership';
 import { Contact } from './components/Contact';
@@ -17,7 +17,7 @@ function App() {
       case ViewState.HOME:
         return (
           <>
-            <Hero onNavigate={setCurrentView} />
+            <HomeHero onNavigate={setCurrentView} />
             <About />
             <Leadership />
             <Contact />
@@ -32,7 +32,7 @@ function App() {
       case ViewState.MEMBERSHIP:
         return <MembershipForm />;
       default:
-        return <Hero onNavigate={setCurrentView} />;
+        return <HomeHero onNavigate={setCurrentView} />;
     }
   };
 
