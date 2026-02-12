@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Navbar } from './components/Navbar';
+import { Navbar } from './components/AppNavbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
 import { Leadership } from './components/Leadership';
